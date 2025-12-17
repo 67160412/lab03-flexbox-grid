@@ -20,7 +20,7 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
-        background: #480f77;
+        background: #0a0880;
         padding: 1rem 2rem;
         box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
         position: sticky;
@@ -44,6 +44,52 @@
       }
       .nav-links a:hover {
         color: #3498db;
+      }
+      /* Hero Section - Flexbox */
+      .hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #4813d8 0%, #31d468 100%);
+        color: rgb(245, 245, 245);
+        padding: 4rem 2rem;
+        text-align: center;
+        min-height: 400px;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+      }
+      .hero-btn {
+        background: #f39c12;
+        color: white;
+        padding: 0.8rem 2rem;
+        border: none;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+      .hero-btn:hover {
+        background: #e67e22;
+      }
+      /* Container */
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+      /* Main Content - Flexbox */
+      .main-content {
+        display: flex;
+        gap: 2rem;
+        margin: 3rem 0;
       }
     </style>
   </head>
